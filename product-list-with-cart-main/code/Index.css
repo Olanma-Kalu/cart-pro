@@ -36,7 +36,7 @@ h1 {
 }
 
 .product-card button {
-  display: block;
+  /* display: block; */
   margin: -22px auto 16px;
   padding: 11px 24px;
   border: 1px solid #ad8a85;
